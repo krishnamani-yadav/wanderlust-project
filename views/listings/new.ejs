@@ -1,0 +1,62 @@
+ <% layout("/layouts/boilerplate") %>
+    <h3>CREAT A NEW LISTING</h3> 
+    <form method ="POST" action="/listings">
+
+        <div class="mb-3">
+        <label for="title" class="for-lable">title</label>
+        <input 
+        name="listing[title]" 
+        placeholder="enter title" 
+        type="text"
+        class="form-control"/>
+        </div>
+
+
+        <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <texarea name="listing[description]" class="form-control"></textarea>
+        </div>
+
+
+        <div class="mb-3">
+        <label for="image" class="form-lable">image Link</label>
+        <input 
+        name="listing[image]"
+        placeholder="enter image URL/LINK"
+        type="text"
+        class="form-control"/>
+        </div>
+
+
+        <div class="mb-3">
+            <label for="price" class="form-label">Price</label>
+        <input 
+        name="listing[price]" 
+        placeholder="enter price" 
+        type="number"
+        class="form-control"/>
+        </div>
+
+
+        <div class="mb-3">
+            <label for="country" class="form-label">Country</label>
+        <input 
+        name="listing[country]" 
+        placeholder="enter country" 
+        type="text"
+        class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label for="location" class="form-label">Location</label>
+        <input name="listing[location]" placeholder="enter location" type="text"/>
+        </div>
+
+        <button class="btn btn-dark add-btn mt-3">Add</button>
+    </form>
+            
+
+    
+
+
+
